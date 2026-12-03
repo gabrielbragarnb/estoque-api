@@ -2,21 +2,21 @@
   "name": "estoque-api",
   "version": "1.0.0",
   "description": "Projeto simples de controle de estoque",
-  "homepage": "https://github.com/heitorhjcostaK1LL/estoque-api#readme",
+  "homepage": "https://github.com/gabrielbragarnb/estoque-api.git",
   "bugs": {
-    "url": "https://github.com/heitorhjcostaK1LL/estoque-api/issues"
+    "url": "https://github.com/gabrielbragarnb/estoque-api/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/heitorhjcostaK1LL/estoque-api.git"
+    "url": "git+https://github.com/gabrielbragarnb/estoque-api.git"
   },
   "license": "ISC",
   "author": "gabrielbragarnb@gmail.com",
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
+    "start": "node index.js",
+    "dev": "nodemon index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
