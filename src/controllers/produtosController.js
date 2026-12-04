@@ -11,7 +11,7 @@ class ProdutoController{
         res.status(201).json({
             "status": "criado",
             "codigo": 201,
-            "mensagem": `O produto ${produto.nome} foi criado! Valor ${produto.preco}`
+            "mensagem": produto
         })
     })
         .catch((err) => {
