@@ -2,7 +2,7 @@
   "name": "estoque-api",
   "version": "1.0.0",
   "description": "Projeto simples de controle de estoque",
-  "homepage": "https://github.com/gabrielbragarnb/estoque-api.git",
+  "homepage": "https://github.com/gabrielbragarnb/estoque-api#readme",
   "bugs": {
     "url": "https://github.com/gabrielbragarnb/estoque-api/issues"
   },
@@ -11,12 +11,13 @@
     "url": "git+https://github.com/gabrielbragarnb/estoque-api.git"
   },
   "license": "ISC",
-  "author": "gabrielbragarnb@gmail.com",
+  "author": "contato@douglaspinheiro.com",
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
     "dev": "nodemon index.js",
+    "start": "node index.js",
+    "migrate": "knex migrate:latest --knexfile src/knexfile.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {

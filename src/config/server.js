@@ -1,18 +1,20 @@
-import express, {json, urlencoded} from 'express';
+import express, { json, urlencoded } from 'express';
 const app = express();
 
-import {loggerMiddleware} from '../middleware/index.js';
+import {loggerMiddleware} from '../middleware/index.js'
 
-//importando as rotas
-import routes from '../routes/index.js';
+// importando as rotas
+import routes from '../routes/index.js'
 
-app.use('/api', routes);
+app.use('/api', routes)
 
-//middleware to formatar o body json
+
+
+// Middleware to formatar o body para JSON
 app.use(json());
-//para formatar od dados do formulário (x-www-form-urlencoded)
-app.use(urlencoded({extended: true }));
+// Para formatar os dados do formulário (x-www-form-urlencoded)
+app.use(urlencoded({ extended: true }));
 
-app.use(loggerMiddleware);
+app.use(loggerMiddleware)
 
 export default app;

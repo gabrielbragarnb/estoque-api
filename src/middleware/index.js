@@ -1,6 +1,5 @@
-import loggerMiddleware from "./logger.js"
+import loggerMiddleware from "./logger.js";
 
-export{
-    loggerMiddleware,
-    
+export {
+    loggerMiddleware
 }

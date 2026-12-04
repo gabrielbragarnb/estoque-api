@@ -1,6 +1,9 @@
 import {Router} from 'express';
 const router = Router();
 
+import produtosController from '../controllers/produtosController.js';
+
+
 router.post('/', (req, res) => {
     let produto = req.body;
 

@@ -1,9 +1,10 @@
-import { Router } from 'express';
-const router = Router();
+import {Router} from 'express'
+const router = Router()
 
-import produtosRoutes from './produtosRoutes.js';
-//registrar as rotas do produtosRoutes
-router.use('/produtos', produtosRoutes);
+import produtosRoutes from './produtosRoutes.js'
+
+// registrar e montar as rotas de produtos
+router.use('/produtos', produtosRoutes)
 
 
-export default router;
+export default router
